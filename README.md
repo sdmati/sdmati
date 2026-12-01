@@ -8,7 +8,7 @@ I focus on **Linux system administration, network infrastructure, virtualization
 
 #### 🔧 Current Focus & Infrastructure
 - **DevOps @ KN Solvro** — maintaining virtual machines and Linux servers hosting student services; implementing hardware disk health monitoring and alerting (`smartd`, `smartctl_exporter`, **Prometheus**, **Grafana**).
-- **Self-Hosted Homelab** — running a physical **Proxmox VE** hypervisor (`HP EliteDesk`), subnet-isolated **OpenWrt** router, **Pi-hole** DNS sinkhole, **Debian** VMs, **Nginx**, and **Tailscale** mesh VPN.
+- **Self-Hosted Homelab** — running a physical **Proxmox VE** hypervisor (`HP EliteDesk`), subnet-isolated **OpenWrt** router, **Pi-hole** DNS sinkhole, **Debian** VMs, and **Tailscale** mesh VPN.
 
 #### 📌 Featured Projects
 - **[homelab](https://github.com/sdmati/homelab)** — Network topology, subnet segmentation, Proxmox VE virtualization, and Linux service documentation for my physical home infrastructure.
