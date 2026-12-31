@@ -12,7 +12,7 @@ I focus on **Linux system administration, network infrastructure, virtualization
 
 #### 📌 Featured Projects
 - **[homelab](https://github.com/sdmati/homelab)** — Network topology, subnet segmentation, Proxmox VE virtualization, and Linux service documentation for my physical home infrastructure.
-- **[drs-agent-sim](https://github.com/sdmati/drs-agent-sim)** — Discrete-time 2D multi-agent simulation of an urban Deposit Return System (`Java 21`, `Gradle`, `LibGDX`, `A*` pathfinding, `FSM`, `JUnit 5`, `GitHub Actions CI`).
+- **[drs-agent-sim](https://github.com/sdmati/drs-agent-sim)** — Discrete-time 2D multi-agent simulation of an urban Deposit Return System (`Java 21`, `Gradle`, `LibGDX`, `A*` pathfinding, `FSM`, `JUnit 5`).
 - **[linux-ssh-hardening](https://github.com/sdmati/linux-ssh-hardening)** — Practical Linux access control & OpenSSH hardening lab (`sshd_config.d` conditional `Match` policies, cryptographic audit via `ssh-audit`, `PerSourcePenalties`, granular `sudoers.d`, Proxmox serial console).
 
 #### 🛠️ Technologies & Tools
